@@ -1,0 +1,11 @@
+ProductKey,ProductName,Category,UnitCost,ListPrice
+1,Summit CRM,CRM,1200,2400
+2,Summit CRM Plus,CRM,1800,3600
+3,Northline ERP,ERP,3500,7000
+4,Northline ERP Pro,ERP,5200,10400
+5,Maple Analytics,Analytics,900,1800
+6,Maple Analytics Cloud,Analytics,1500,3000
+7,PrairiePay,Payments,400,800
+8,PrairiePay Enterprise,Payments,800,1600
+9,Coastline Support,Services,250,500
+10,Coastline Premier,Services,600,1200
